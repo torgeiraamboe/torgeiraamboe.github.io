@@ -10,7 +10,11 @@ I am interested in a variety of topics, usually centered around mathematics, phi
 
 ### Papers
 
-- **Positselski duality in \(\infty\)-categories** \
+- **Classification of localizing subcategories along $t$-structures** \
+    Torgeir Aambø \
+    To appear in *Journal of Pure and Applied Algebra* ([arXiv](https://arxiv.org/abs/2412.09391))
+
+- **Positselski duality in $\infty$-categories** \
     Torgeir Aambø \
     [*Mathematica Scandinavica* 132:3 (2026), pp. 503--526](https://doi.org/10.2140/mscand.2026.132.503)
     ([arXiv](https://arxiv.org/abs/2411.04060))
@@ -34,11 +38,7 @@ I am interested in a variety of topics, usually centered around mathematics, phi
     Torgeir Aambø \
     ([arXiv:2603.04188](https://arxiv.org/abs/2603.04188)) (Submitted)
 
-- **Classification of localizing subcategories along \(t\)-structures** \
-    Torgeir Aambø \
-    ([arXiv:2412.09391](https://arxiv.org/abs/2412.09391)) (Submitted)
-
-- **Formality of spaces with Lusternik--Schnirelmann category \(1\)** \
+- **Formality of spaces with Lusternik--Schnirelmann category $1$** \
     Torgeir Aambø \
     ([arXiv:2111.06167](https://arxiv.org/abs/2111.06167))
 

@@ -12,6 +12,14 @@ weight: 1
 
 <details>
     <summary>
+        <b>Conference:</b> The battle for autonomy, 27.11.26
+    </summary>
+    <ul>
+        
+</details>
+
+<details>
+    <summary>
         <b>Conference:</b> From solution spaces to scenario classes, 20.10.26
     </summary>
     <ul>

@@ -11,6 +11,8 @@ For more quick updates on what I read, add me on [Goodreads](https://www.goodrea
 
 # 2026
 
+- ***The hair-carpet weavers*** -- Andreas Eschbach
+- *The crisis of narration* -- Byung-Chul Han
 - *85 seconds to midnight: A physisist's argument against rearmament* -- Carlo Rovelli
 - *If anyone builds it, eveyone dies: Why superhuman AI would kill us all* -- Eliezer Yudkowsky and Nate Soares
 - *Project Maven: A colonel, his team, and the dawn of AI warfare* -- Katrina Mason
