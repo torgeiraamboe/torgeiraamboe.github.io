@@ -12,6 +12,8 @@ I did my PhD in pure mathematics at the Norwegian University of Science and Tech
 
 In my spare time I play drums in some [bands]({{<ref "misc/../../misc/music_and_other.md" >}}), and I like [reading]({{<ref "have-read">}}), [bouldering, hiking and running](https://www.strava.com/athletes/104823864). 
 
+Contact: torgeir[dot]aambo[at]ffi[dot]no
+
 
 
 <style>body {text-align: justify}</style>

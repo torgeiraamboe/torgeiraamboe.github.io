@@ -14,6 +14,10 @@ I am interested in a variety of topics, usually centered around mathematics, phi
     Torgeir Aambø \
     To appear in *Journal of Pure and Applied Algebra* ([arXiv](https://arxiv.org/abs/2412.09391))
 
+- **Modelling the effects of cyber operations in wargames** \
+    Torgeir Aambø, Geir Enemo, Alf Christian Hennum \
+    [FFI-rapport 26/042 (2026)](https://www.ffi.no/publikasjoner/arkiv/modelling-the-effects-of-cyber-operations-in-wargames)
+
 - **Positselski duality in $\infty$-categories** \
     Torgeir Aambø \
     [*Mathematica Scandinavica* 132:3 (2026), pp. 503--526](https://doi.org/10.2140/mscand.2026.132.503)
@@ -28,7 +32,7 @@ I am interested in a variety of topics, usually centered around mathematics, phi
 
 - **Possibilistic operators in Formal Concept Analysis as Kan extensions** \
     Torgeir Aambø \
-    ([arXiv:2607.26776](https://arxiv.org/abs/2607.26776))
+    ([arXiv:2607.26776](https://arxiv.org/abs/2607.26776)) (Submitted)
 
 - **Collective deterrence as a classification problem: Voting rules, deterrence credibility, and escalation risk** \
     Torgeir Aambø \

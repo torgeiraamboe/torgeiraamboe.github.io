@@ -11,6 +11,9 @@ For more quick updates on what I read, add me on [Goodreads](https://www.goodrea
 
 # 2026
 
+- *How much land does a man need* -- Leo Tolstoy
+- *The dream of a rediculous man* -- Fyodor Dostoyevsky
+- *The end of everything* -- Michael John Harrison
 - ***The hair-carpet weavers*** -- Andreas Eschbach
 - *The crisis of narration* -- Byung-Chul Han
 - *85 seconds to midnight: A physisist's argument against rearmament* -- Carlo Rovelli
