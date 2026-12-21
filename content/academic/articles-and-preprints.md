@@ -12,7 +12,7 @@ I am interested in a variety of topics, usually centered around mathematics, phi
 
 - **Classification of localizing subcategories along $t$-structures** \
     Torgeir Aambø \
-    To appear in *Journal of Pure and Applied Algebra* ([arXiv](https://arxiv.org/abs/2412.09391))
+    [*Journal of Pure and Applied Algebra* 231:1 (2027)](https://doi.org/10.1016/j.jpaa.2026.108467) ([arXiv](https://arxiv.org/abs/2412.09391))
 
 - **Modelling the effects of cyber operations in wargames** \
     Torgeir Aambø, Geir Enemo, Alf Christian Hennum \

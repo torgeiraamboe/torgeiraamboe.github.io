@@ -7,10 +7,12 @@ ShowReadingTime: false
 summary: "A list of books that I have read."
 ---
 
-For more quick updates on what I read, add me on [Goodreads](https://www.goodreads.com/user/show/114893066-torgeir-aamb). Some books I particularily enjoyed are highlighted in bold. 
+For more quick updates on what I read, add me on [Goodreads](https://www.goodreads.com/user/show/114893066-torgeir-aamb). Some books I particularily enjoyed are highlighted in bold. Numbers in parantheses denote rereads. 
 
 # 2026
 
+- *Barske glæder* -- Peter Wessel Zapfe
+- *The life inside: A memoir of prison, family and philosophy* -- Andy West
 - *How much land does a man need* -- Leo Tolstoy
 - *The dream of a rediculous man* -- Fyodor Dostoyevsky
 - *The end of everything* -- Michael John Harrison
@@ -38,7 +40,7 @@ For more quick updates on what I read, add me on [Goodreads](https://www.goodrea
 - ***The black swan: The impact of the highly improbable*** -- Nassim Nicholas Taleb
 - *Hillbilly elegy: A memoir of a family and culture in crisis* -- James David Vance
 - *Mending reality: An advocates exsistential journey with mental health* -- Cohen Miles-Rath
-- ***Invisible cities*** -- Italo Calvino
+- ***Invisible cities*** -- Italo Calvino (2)
 - *The plague* -- Albert Camus
 - *Operation Heartbreak* -- Duff Cooper
 - *The Prince* -- Niccolò Machiavelli
@@ -237,7 +239,7 @@ For more quick updates on what I read, add me on [Goodreads](https://www.goodrea
 - *The little prince* -- Antoine de Saint-Exupéry
 - *In watermelon sugar* -- Richard Brautigan
 - *Candide* -- Voltaire
-- ***On the shortness of life*** -- Lucius Seneca
+- ***On the shortness of life*** -- Lucius Seneca (2)
 - *Bois* -- Runa Borch Skolseg
 - *Reflections on the Guillotine* -- Albert Camus
 - *Beatrice and Virgil* -- Yann Martel
@@ -331,6 +333,7 @@ For more quick updates on what I read, add me on [Goodreads](https://www.goodrea
 
 |Year|Fiction|Non-fiction|Total|
 |----|-------|-----------|-----|
+|2026|19     |32         |51   |
 |2025|25     |26         |51   |
 |2024|19     |27         |46   |
 |2023|23     |27         |50   |
